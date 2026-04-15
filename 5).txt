@@ -1,0 +1,9 @@
+5)
+Dado que o sistema impede votos múltiplos para melhor resultados da votação
+Quando o usuário tenta votar em uma startup que ele já votou anteriormente
+Então o sistema impede o voto múltiplo do usuário
+
+6)
+Dadi que o sistema responde em 5ms
+Quando usuário vai fazer login
+Então o banco de dados SQL atualiza a tabela tb_usuarios e as cores do sistema ficam neutras

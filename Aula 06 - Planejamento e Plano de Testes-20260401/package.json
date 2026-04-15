@@ -1,0 +1,15 @@
+{
+  "name": "aula-06---planejamento-e-plano-de-testes-20260401",
+  "version": "1.0.0",
+  "description": "",
+  "main": "testedesconto.teste.js",
+  "scripts": {
+      "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
